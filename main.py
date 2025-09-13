@@ -1,0 +1,1 @@
+print("Hello, Nilesh! Your IntelliJ Python project is ready.")
